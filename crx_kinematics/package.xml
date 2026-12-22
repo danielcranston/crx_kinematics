@@ -11,8 +11,9 @@
   <depend>moveit_core</depend>
   <depend>pluginlib</depend>
   <depend>tf2_eigen</depend>
+  <depend>rclcpp</depend>
 
-  <buildtool_depend>ament_cmake_ros</buildtool_depend>
+  <buildtool_depend>ament_cmake</buildtool_depend>
 
   <test_depend>ament_cmake_gtest</test_depend>
 
