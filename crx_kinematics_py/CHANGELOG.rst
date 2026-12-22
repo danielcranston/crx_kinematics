@@ -2,8 +2,8 @@
 Changelog for package crx_kinematics_py
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+1.1.0 (2026-12-22)
+------------------
 * Fixup pluginlib dependency export, appease colcon lint (`#4 <https://github.com/danielcranston/crx_kinematics/issues/4>`_)
 * Contributors: Daniel Cranston
 

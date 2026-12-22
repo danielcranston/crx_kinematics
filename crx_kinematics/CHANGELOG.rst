@@ -2,8 +2,8 @@
 Changelog for package crx_kinematics
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-Forthcoming
------------
+1.1.0 (2026-12-22)
+------------------
 * Fixup pluginlib dependency export, appease colcon lint (`#4 <https://github.com/danielcranston/crx_kinematics/issues/4>`_)
 * Add support for crx3ia
 * Refactor test_crx_kinematics_plugin.cpp slightly
