@@ -53,5 +53,5 @@ if(BUILD_TESTING)
 endif()
 
 ament_export_targets(export_crx_kinematics HAS_LIBRARY_TARGET)
-ament_export_dependencies(moveit_core pluginlibv3 rclcpp)
+ament_export_dependencies(moveit_core pluginlib rclcpp)
 ament_package()
