@@ -4,7 +4,6 @@
 
 [![Humble](https://github.com/danielcranston/crx_kinematics/actions/workflows/humble.yml/badge.svg?branch=master)](https://github.com/danielcranston/crx_kinematics/actions/workflows/humble.yml)
 [![Jazzy](https://github.com/danielcranston/crx_kinematics/actions/workflows/jazzy.yml/badge.svg?branch=master)](https://github.com/danielcranston/crx_kinematics/actions/workflows/jazzy.yml)
-[![Kilted](https://github.com/danielcranston/crx_kinematics/actions/workflows/kilted.yml/badge.svg?branch=master)](https://github.com/danielcranston/crx_kinematics/actions/workflows/kilted.yml)
 [![Rolling](https://github.com/danielcranston/crx_kinematics/actions/workflows/rolling.yml/badge.svg?branch=master)](https://github.com/danielcranston/crx_kinematics/actions/workflows/rolling.yml)
 
 </div>
