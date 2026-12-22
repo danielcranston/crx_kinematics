@@ -40,3 +40,13 @@ jobs:
 
       - name: Check test results
         run: colcon test-result --all --verbose
+
+      - name: Run colcon lint
+        shell: bash
+        if: ${{ !contains(inputs.docker_image, 'rolling') && !contains(inputs.docker_image, 'lyrical') }} # Seems colcon lint has some ast issues in Python 3.14+
+        run: |
+          sudo apt install -y python3-pip
+          export PIP_BREAK_SYSTEM_PACKAGES=1 # For Jazzy and beyond. See e.g. https://discourse.openrobotics.org/t/rosdep-for-pip-is-broken-on-jazzy/38981
+          pip install colcon-lint
+          source install/setup.bash
+          colcon lint --packages-select crx_kinematics crx_kinematics_py
